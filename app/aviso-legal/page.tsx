@@ -24,7 +24,7 @@ export default function AvisoLegal() {
       description="Quiénes somos, qué puedes hacer en este sitio y a quién pertenece lo que hay en él."
       actualizado="12 de noviembre de 2026"
     >
-      <Bloque n="01" titulo="Datos identificativos">
+      <Bloque titulo="Datos identificativos">
         <p>
           En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la
           sociedad de la información y de comercio electrónico, se hacen
@@ -57,7 +57,7 @@ export default function AvisoLegal() {
         </div>
       </Bloque>
 
-      <Bloque n="02" titulo="Objeto del sitio">
+      <Bloque titulo="Objeto del sitio">
         <p>
           EcoReforest es una asociación sin ánimo de lucro que combate la
           desertificación en España mediante la restauración de suelos
@@ -71,7 +71,7 @@ export default function AvisoLegal() {
         </p>
       </Bloque>
 
-      <Bloque n="03" titulo="Condiciones de uso">
+      <Bloque titulo="Condiciones de uso">
         <p>
           Al navegar por este sitio aceptas estas condiciones. Te comprometes a
           hacer un uso lícito del sitio y a no emplearlo para actividades
@@ -86,7 +86,7 @@ export default function AvisoLegal() {
         </p>
       </Bloque>
 
-      <Bloque n="04" titulo="Propiedad intelectual e industrial">
+      <Bloque titulo="Propiedad intelectual e industrial">
         <p>
           La denominación EcoReforest, su logotipo, los textos, fotografías,
           ilustraciones, vídeos, el diseño del sitio y el código que lo sostiene
@@ -101,7 +101,7 @@ export default function AvisoLegal() {
         </p>
       </Bloque>
 
-      <Bloque n="05" titulo="Responsabilidad">
+      <Bloque titulo="Responsabilidad">
         <p>
           Ponemos un cuidado razonable en que la información publicada sea
           exacta y esté actualizada, pero los contenidos divulgativos y las
@@ -116,7 +116,7 @@ export default function AvisoLegal() {
         </p>
       </Bloque>
 
-      <Bloque n="06" titulo="Protección de datos y cookies">
+      <Bloque titulo="Protección de datos y cookies">
         <p>
           El tratamiento de los datos personales que nos facilitas está
           detallado en la{' '}
@@ -137,7 +137,7 @@ export default function AvisoLegal() {
         </p>
       </Bloque>
 
-      <Bloque n="07" titulo="Legislación aplicable">
+      <Bloque titulo="Legislación aplicable">
         <p>
           Este aviso legal se rige por la legislación española. Para cualquier
           controversia serán competentes los juzgados y tribunales que

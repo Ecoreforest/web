@@ -86,20 +86,17 @@ export function LegalLayout({
   );
 }
 
-/** Sección numerada. */
+/** Sección. */
 export function Bloque({
-  n,
   titulo,
   children,
 }: {
-  n: string;
   titulo: string;
   children: React.ReactNode;
 }) {
   return (
     <section className="mb-14">
-      <div className="flex items-baseline gap-4 mb-5">
-        <span className="text-xs font-mono text-smoke/70">{n}</span>
+      <div className="mb-5">
         <h2 className="text-xl lg:text-2xl font-semibold tracking-tight text-ink">
           {titulo}
         </h2>

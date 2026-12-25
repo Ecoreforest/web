@@ -25,7 +25,7 @@ export default function Privacidad() {
       description="Qué datos nos das, qué hacemos con ellos y qué puedes exigirnos. Sin jerga innecesaria."
       actualizado="12 de noviembre de 2026"
     >
-      <Bloque n="01" titulo="Quién es el responsable">
+      <Bloque titulo="Quién es el responsable">
         <div className="pt-1">
           <Fila clave="Responsable">
             EcoReforest, asociación sin ánimo de lucro
@@ -52,7 +52,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="02" titulo="Qué datos tratamos y por qué">
+      <Bloque titulo="Qué datos tratamos y por qué">
         <p>
           Solo tratamos los datos que nos das tú. No compramos bases de datos ni
           recogemos información de terceros.
@@ -106,7 +106,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="03" titulo="Cuánto tiempo los guardamos">
+      <Bloque titulo="Cuánto tiempo los guardamos">
         <p>
           Los mensajes de contacto, mientras dure la conversación y durante el
           tiempo razonable posterior para poder retomarla. Tu correo del
@@ -118,7 +118,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="04" titulo="Con quién los compartimos">
+      <Bloque titulo="Con quién los compartimos">
         <p>
           No vendemos ni cedemos tus datos a nadie. Sí los tratan por nuestra
           cuenta los proveedores que hacen funcionar el sitio, con contratos de
@@ -152,7 +152,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="05" titulo="Tus derechos">
+      <Bloque titulo="Tus derechos">
         <p>
           Puedes pedirnos en cualquier momento acceder a tus datos,
           rectificarlos, suprimirlos, limitar su tratamiento, oponerte a él y
@@ -178,7 +178,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="06" titulo="Seguridad">
+      <Bloque titulo="Seguridad">
         <p>
           Aplicamos medidas técnicas y organizativas razonables para proteger
           tus datos: el sitio se sirve cifrado mediante HTTPS, el acceso a la
@@ -194,7 +194,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="07" titulo="Menores de edad">
+      <Bloque titulo="Menores de edad">
         <p>
           Este sitio no está dirigido a menores de catorce años y no recogemos
           sus datos conscientemente. Si detectamos que hemos recibido datos de
@@ -203,7 +203,7 @@ export default function Privacidad() {
         </p>
       </Bloque>
 
-      <Bloque n="08" titulo="Cambios en esta política">
+      <Bloque titulo="Cambios en esta política">
         <p>
           Si cambiamos la forma en que tratamos tus datos, actualizaremos esta
           página y modificaremos la fecha del pie. Si el cambio es relevante y

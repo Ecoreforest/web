@@ -28,7 +28,7 @@ export default function Cookies() {
       description="La versión corta: no te rastreamos. No hay analítica, ni publicidad, ni píxeles de redes sociales."
       actualizado="12 de noviembre de 2026"
     >
-      <Bloque n="01" titulo="Qué es una cookie">
+      <Bloque titulo="Qué es una cookie">
         <p>
           Una cookie es un pequeño archivo que un sitio web guarda en tu
           dispositivo cuando lo visitas. Sirve para cosas tan corrientes como
@@ -42,7 +42,7 @@ export default function Cookies() {
         </p>
       </Bloque>
 
-      <Bloque n="02" titulo="Qué usamos en este sitio">
+      <Bloque titulo="Qué usamos en este sitio">
         <p>
           Nada que requiera tu consentimiento. Este sitio{' '}
           <span className="text-ink">no instala cookies de analítica</span>, ni
@@ -68,7 +68,7 @@ export default function Cookies() {
         </div>
       </Bloque>
 
-      <Bloque n="03" titulo="Por qué no ves un banner">
+      <Bloque titulo="Por qué no ves un banner">
         <p>
           El artículo 22.2 de la Ley 34/2002 exige pedir consentimiento antes de
           almacenar información en tu dispositivo, salvo cuando ese
@@ -85,7 +85,7 @@ export default function Cookies() {
         </p>
       </Bloque>
 
-      <Bloque n="04" titulo="Servicios de terceros">
+      <Bloque titulo="Servicios de terceros">
         <p>
           Hay dos momentos en los que sales de nuestro terreno y entras en el de
           un tercero, que aplica sus propias políticas:
@@ -105,7 +105,7 @@ export default function Cookies() {
         </div>
       </Bloque>
 
-      <Bloque n="05" titulo="Cómo controlarlas tú">
+      <Bloque titulo="Cómo controlarlas tú">
         <p>
           Aunque aquí no haya nada que bloquear, todos los navegadores permiten
           ver, borrar y bloquear las cookies de cualquier sitio desde sus
@@ -114,7 +114,7 @@ export default function Cookies() {
         </p>
       </Bloque>
 
-      <Bloque n="06" titulo="Datos personales">
+      <Bloque titulo="Datos personales">
         <p>
           Lo que sí hacemos con los datos que nos facilitas voluntariamente —al
           escribirnos, suscribirte o hacerte socio— está explicado en la{' '}
