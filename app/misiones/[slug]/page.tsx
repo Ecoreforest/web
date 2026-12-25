@@ -201,25 +201,6 @@ export default function MisionPage({ params }: Props) {
           <Dato clave="Financiación" valor={m.apoyos.financiacion} />
         </Bloque>
 
-        {/* Vínculo con la tienda */}
-        {m.lotes.length > 0 && (
-          <Bloque
-            titulo="Prendas que la financian"
-            intro="Estas tiradas de Forest Classics destinan sus ingresos a esta misión. Si tienes una en casa, su etiqueta trae este terreno."
-          >
-            {m.lotes.map((codigo) => (
-              <div key={codigo} className="py-5 border-b border-ash">
-                <a
-                  href={`https://ecoreforest.com/lote/${codigo}`}
-                  className="font-mono text-sm tracking-[0.1em] text-ink hover:text-forest transition-colors"
-                >
-                  {codigo} →
-                </a>
-              </div>
-            ))}
-          </Bloque>
-        )}
-
         {/* Cierre */}
         <section className="border-t border-ash pt-12">
           <p className="text-base text-smoke leading-relaxed max-w-2xl mb-10">

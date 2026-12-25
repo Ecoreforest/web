@@ -106,37 +106,6 @@ export default function Misiones() {
         </div>
       </section>
 
-      <section className="bg-ink text-bone">
-        <div className="container-x max-w-5xl py-20 lg:py-28">
-          <h2 className="text-display-sm font-semibold tracking-tight max-w-2xl">
-            Cada prenda de Forest Classics{' '}
-            <span className="italic-display font-normal">
-              financia una de estas misiones.
-            </span>
-          </h2>
-          <p className="mt-6 text-base lg:text-lg text-bone/70 leading-relaxed max-w-xl">
-            La etiqueta de cada prenda lleva un código que abre su ficha de
-            trazabilidad, y de ahí se llega hasta aquí. De la camiseta al
-            terreno, sin intermediarios ni porcentajes en letra pequeña.
-          </p>
-          <div className="mt-10 flex flex-col sm:flex-row gap-6">
-            <a
-              href="https://ecoreforest.com"
-              className="inline-flex items-center gap-2 text-sm font-medium text-bone hover:text-bone/70 transition-colors"
-            >
-              Ver la colección
-              <span aria-hidden="true">→</span>
-            </a>
-            <Link
-              href="/colabora"
-              className="inline-flex items-center gap-2 text-sm font-medium text-bone hover:text-bone/70 transition-colors"
-            >
-              Otras formas de colaborar
-              <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

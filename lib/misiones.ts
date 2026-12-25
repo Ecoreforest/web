@@ -71,9 +71,6 @@ export type Mision = {
     empresas: Dato;
     financiacion: Dato;
   };
-
-  /** Códigos de lote de Forest Classics que financian esta misión. */
-  lotes: string[];
 };
 
 export const MISIONES: Mision[] = [
@@ -126,7 +123,6 @@ export const MISIONES: Mision[] = [
       financiacion: PENDIENTE,
     },
 
-    lotes: [],
   },
 ];
 
