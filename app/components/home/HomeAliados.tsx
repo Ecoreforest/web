@@ -6,7 +6,6 @@ import SectionEyebrow from '../SectionEyebrow';
 
 const marcos = [
   'Pacto Verde Europeo',
-  'Next Generation EU',
   'Plan Forestal Español 2022-2032',
   'Estrategia de Biodiversidad 2030',
   'LIFE 2026',
