@@ -38,7 +38,7 @@ const fundadores: Fundador[] = [
   {
     nombre: 'Santiago Colino',
     bio1:
-      'Creative Business. Lidera la innovación y las alianzas estratégicas (LIFE 2026, Next Generation EU) y la transparencia económica de la asociación.',
+      'Creative Business. Lidera la innovación, las alianzas estratégicas del proyecto y la transparencia económica de la asociación.',
     bio2:
       'Diseña los modelos económicos que sustentan el plan a cinco años y supervisa cada euro que entra y sale del proyecto.',
     imagen:
