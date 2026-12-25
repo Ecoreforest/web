@@ -37,6 +37,14 @@ type Tier = {
   imagen: string;
   /** Texto alternativo de la foto (accesibilidad y SEO). */
   alt: string;
+  /**
+   * Fuerza del degradado oscuro que va encima de la foto.
+   * Se ajusta por tarjeta porque las fotos no tienen el mismo brillo:
+   * una foto ya oscura necesita poco, una clara necesita mucho.
+   * Son clases Tailwind completas a propósito (Tailwind no entiende
+   * clases construidas a trozos, tienen que estar escritas enteras).
+   */
+  oscurecer: string;
 };
 
 const tiers: Tier[] = [
@@ -55,8 +63,9 @@ const tiers: Tier[] = [
     ],
     cta: 'Hacerme socio Semilla',
     imagen:
-      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1778869860/compost-en-manos_dz50df.png',
-    alt: 'Compost maduro sostenido en las manos',
+      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1798173965/semilla_n9vssf.jpg',
+    alt: 'Bellotas recogidas, listas para germinar',
+    oscurecer: 'from-ink/55 via-ink/72 to-ink/93',
   },
   {
     id: 'planton',
@@ -73,8 +82,9 @@ const tiers: Tier[] = [
     ],
     cta: 'Hacerme socio Plantón',
     imagen:
-      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1778869811/voluntariado-planton_cgm37j.png',
-    alt: 'Plantón joven recién plantado en el terreno',
+      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1798173957/planton_tncff4.jpg',
+    alt: 'Follaje joven y denso en penumbra',
+    oscurecer: 'from-ink/25 via-ink/48 to-ink/82',
   },
   {
     id: 'bosque',
@@ -91,8 +101,9 @@ const tiers: Tier[] = [
     ],
     cta: 'Hacerme socio Bosque',
     imagen:
-      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1777895092/bosque-mediterraneo_peuyt6.jpg',
-    alt: 'Bosque mediterráneo consolidado',
+      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1798173947/bosque_fpo8lv.jpg',
+    alt: 'Bosque maduro con la luz entrando entre los troncos',
+    oscurecer: 'from-ink/42 via-ink/62 to-ink/89',
   },
   {
     id: 'libre',
@@ -109,8 +120,9 @@ const tiers: Tier[] = [
     ],
     cta: 'Aportar',
     imagen:
-      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1778869862/costa-rica-despues_u1njep.jpg',
-    alt: 'Terreno restaurado años después de la intervención',
+      'https://res.cloudinary.com/dekgmk73i/image/upload/q_auto/f_auto/v1798173972/tueliges_jga7l7.jpg',
+    alt: 'Masa forestal vista desde el aire',
+    oscurecer: 'from-ink/22 via-ink/42 to-ink/80',
   },
 ];
 
@@ -213,7 +225,7 @@ export default function HomeSuscripcion() {
                 {/* Degradado: garantiza que el texto se lea sobre cualquier foto */}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/75 to-ink/95"
+                  className={`absolute inset-0 bg-gradient-to-b ${tier.oscurecer}`}
                 />
 
                 {/* Contenido */}
