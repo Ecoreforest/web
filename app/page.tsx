@@ -9,7 +9,7 @@ import HomeProceso from './components/home/HomeProceso';
 import HomeLineas from './components/home/HomeLineas';
 import HomeTecnologia from './components/home/HomeTecnologia';
 import HomeAliados from './components/home/HomeAliados';
-import HomeDonantes from './components/home/HomeDonantes';
+// import HomeDonantes from './components/home/HomeDonantes';
 import HomeSuscripcion from './components/home/HomeSuscripcion';
 import HomeCTA from './components/home/HomeCTA';
 
@@ -131,7 +131,7 @@ export default function Home() {
       <HomeLineas />
       <HomeTecnologia />
       <HomeAliados />
-      <HomeDonantes />
+      {/* <HomeDonantes /> */}
       <HomeSuscripcion />
       <HomeCTA />
     </>
