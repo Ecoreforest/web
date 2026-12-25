@@ -17,10 +17,6 @@ const europeo = [
     titulo: 'Programa LIFE 2021-2027',
     descripcion: 'Instrumento principal de financiación ambiental europea. Convocatoria LIFE 2026 prevista.',
   },
-  {
-    titulo: 'Next Generation EU',
-    descripcion: '€42.000 M asignados a España para objetivos climáticos. Componente 4: restauración de ecosistemas.',
-  },
 ];
 
 const espanol = [
